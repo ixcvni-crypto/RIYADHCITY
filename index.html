@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدينة الرياض</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+@font-face {
+  font-family: "Fatima";
+  src: url("Fatima.ttf");
+}
+
+body{
+  margin:0;
+  font-family:"Fatima","Cairo",Tahoma;
+  background:#f5f5f5;
+  line-height:2.1;
+}
+
+.hero{
+  background:
+    linear-gradient(rgba(80,80,80,0.65),rgba(255,255,255,0.8)),
+    url("https://assets.enuygun.com/media/lib/570x400/uploads/image/riyadh-54605.jpeg");
+  background-size:cover;
+  background-position:center;
+  height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#444;
+}
+
+.hero h1{
+  font-size:60px;
+  margin:0;
+}
+.hero p{
+  font-size:22px;
+}
+
+nav{
+  background:linear-gradient(to left,#8e8e8e,#d9d9d9);
+  padding:15px;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+nav a{
+  color:#222;
+  text-decoration:none;
+  margin:0 18px;
+  font-weight:bold;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+section{
+  margin-bottom:70px;
+}
+
+h2{
+  color:#555;
+  font-size:32px;
+  border-right:6px solid #c0c0c0;
+  padding-right:15px;
+}
+
+p{
+  font-size:18px;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+  margin-top:20px;
+}
+.gallery img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+iframe{
+  width:100%;
+  height:450px;
+  border:none;
+  border-radius:15px;
+}
+
+form{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 0 20px rgba(0,0,0,0.1);
+}
+input,textarea{
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+}
+button{
+  background:#8e8e8e;
+  color:white;
+  border:none;
+  padding:15px;
+  width:100%;
+  font-size:18px;
+}
+
+footer{
+  background:linear-gradient(to left,#8e8e8e,#d9d9d9);
+  color:#222;
+  text-align:center;
+  padding:25px;
+  font-size:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div>
+    <p>السعودية بعيون تقنية</p>
+    <h1>مدينة الرياض</h1>
+    <p>قلب المملكة النابض بالحياة والتطور</p>
+  </div>
+</div>
+
+<nav>
+  <a href="#about">نبذة</a>
+  <a href="#location">الموقع الجغرافي</a>
+  <a href="#history">تاريخ المدينة</a>
+  <a href="#nature">الطبيعة والحياة الفطرية</a>
+  <a href="#climate">المناخ</a>
+  <a href="#video">فيديو</a>
+  <a href="#contact">تواصل</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+<h2>نبذة عن مدينة الرياض</h2>
+<p>
+تُعدّ مدينة الرياض عاصمة المملكة العربية السعودية وأكبر مدنها، وهي مركز سياسي واقتصادي وثقافي مهم. تجمع الرياض بين الأصالة التاريخية والتطور العمراني الحديث، مما يجعلها مدينة نابضة بالحياة.
+</p>
+<div class="gallery">
+<img src="https://cdn.alweb.com/thumbs/travel/article/fit710x532/%D9%85%D8%A7-%D9%87%D9%8A-%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6.jpg">
+<img src="https://www.economy-today.com/economy/uploads/2025/11/Gj_7338W0AArQRy-9.jpg">
+</div>
+</section>
+
+<section id="location">
+<h2> الموقع الجغرافي</h2>
+<p>
+تقع مدينة الرياض في وسط المملكة العربية السعودية على هضبة نجد، وتتميز بموقعها الاستراتيجي الذي يربط بين مختلف مناطق المملكة.
+</p>
+<div class="gallery">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Ar_Riyad_in_Saudi_Arabia.svg/330px-Ar_Riyad_in_Saudi_Arabia.svg.png">
+<img src="https://cdn.alweb.com/thumbs/arabcountriesguide/article/fit710x532/1/%D9%85%D8%A7-%D9%87%D9%88-%D9%85%D9%88%D9%82%D8%B9-%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%84%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A-%D9%88%D8%A7%D9%84%D9%81%D9%84%D9%83%D9%8A.jpeg">
+</div>
+</section>
+
+<section id="history">
+<h2>تاريخ المدينة</h2>
+<p>
+يعود تاريخ مدينة الرياض إلى مئات السنين، وكانت تُعرف قديمًا باسم "حَجْر اليمامة". شهدت تطورًا كبيرًا بعد أن أصبحت عاصمة الدولة السعودية، خاصة في عهد الملك عبدالعزيز آل سعود رحمه الله.
+</p>
+
+<div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center;">
+
+<div style="text-align:center; width:180px; background:#d9d9d9; padding:10px; border-radius:10px;">
+<img src="https://www.kapl.org.sa/uploads/1642851691-01.png" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+<p style="margin:5px 0; font-weight:bold; color:#555;">قصر المصمك</p>
+</div>
+
+<div style="text-align:center; width:180px; background:#d9d9d9; padding:10px; border-radius:10px;">
+<img src="https://saudipedia.com/saudipedia/uploads/images/2023/09/10/67325.jpg" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+<p style="margin:5px 0; font-weight:bold; color:#555;">الدرعية التاريخية</p>
+</div>
+
+</div>
+</section>
+
+<section id="nature">
+<h2>الحياة الفطرية والمحميات</h2>
+<p>
+تضم منطقة الرياض عددًا من المحميات الطبيعية التي تحافظ على الحياة الفطرية، مثل محمية عروق بني معارض، حيث تعيش أنواع متعددة من الحيوانات والنباتات الصحراوية.
+</p>
+
+<div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center;">
+<div style="text-align:center; width:180px; background:#d9d9d9; padding:10px; border-radius:10px;">
+<img src="https://static.arrajol.com/users/user471301/%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%B9%D8%B1%D9%88%D9%82%20%D8%A8%D9%86%D9%8A%20%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%20%D9%81%D9%8A%20%D9%82%D8%A7%D8%A6%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%20%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9%20%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%B3%D9%83%D9%88.jpg" style="width:100%; height:180px; object-fit:cover; border-radius:8px;">
+<p style="margin:5px 0; font-weight:bold; color:#555;">محمية عروق بني معارض</p>
+</div>
+</div>
+</section>
+
+<section id="climate">
+<h2>المناخ</h2>
+<p>
+يسود مدينة الرياض مناخ صحراوي؛ حار صيفًا وبارد نسبيًا شتاءً، مع قلة في الأمطار، مما يجعل فصل الشتاء الأنسب للأنشطة الخارجية.
+</p>
+
+<div style="display:flex; justify-content:center;">
+<div style="width:320px; background:#d9d9d9; padding:10px; border-radius:10px;">
+
+<iframe src="https://www.meteoblue.com/ar/weather/widget/daily/riyadh_saudi-arabia_108410?days=4&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&layout=light"></iframe>
+
+<p style="margin:8px 0 0; font-weight:bold; color:#555;">حالة الطقس – مدينة الرياض</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>أماكن ترفيهية في الرياض</h2>
+<p>تحتوي الرياض على العديد من الأماكن الترفيهية، مثل:</p>
+<ul>
+<li>بوليفارد رياض سيتي</li>
+<li>حديقة الملك عبدالله</li>
+<li>منتزه السلام</li>
+<li>المجمعات التجارية الكبرى</li>
+</ul>
+</section>
+
+<section id="video">
+<h2>فيديو عن افضل معالم الرياض الترفيهية</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7z3TKVvHAvI?si=_Y33-4_bWMaVoa80" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+<h2 id="contact">تواصل معنا</h2>
+<form>
+<input type="text" placeholder="الاسم" required>
+<input type="email" placeholder="البريد الإلكتروني" required>
+<textarea rows="5" placeholder="رسالتك"></textarea>
+<button>إرسال</button>
+</form>
+
+</div>
+
+<footer>
+© لانا الشمراني وجنى عسيري | مشروع ويب عن مدينة الرياض
+</footer>
+
+</body>
+</html>
